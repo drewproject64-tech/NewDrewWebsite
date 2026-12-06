@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+*.sqlite*
+node_modules/
+dist/
+private-proof/
+drew-fx-platform/
